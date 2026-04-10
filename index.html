@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shruti's codea</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gaegu&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="start-screen" class="screen active-screen">
+        <button id="start-button" aria-label="start game"></button>
+    </div>
+
+    <div id="lesson-screen" class="screen">
+        <div id="lesson-card">
+            <h1>welcome to codea ♡</h1>
+            <p>
+                use code to make drinks for customers (｡•ᴗ•｡)<br><br>
+                lesson 1: following steps ♡<br>
+                every drink is made by following steps in order.
+            </p>
+            <button id="start-lesson-button">start lesson →</button>
+        </div>
+    </div>
+
+    <div id="customer-screen" class="screen">
+        <div id="customer-area">
+            <img id="customer-image" src="assets/customers/customer1/happy.PNG" alt="customer">
+
+            <div id="speech-bubble">
+                <img id="speech-bubble-image" src="assets/ui/text bubble.png" alt="speech bubble">
+                <p id="speech-text">can i get a milk tea with boba?</p>
+            </div>
+        </div>
+
+        <button id="make-drink-button">make drink →</button>
+
+        <img id="table-image" src="assets/backgrounds/coffee shop table.png" alt="table">
+    </div>
+
+    <div id="coding-screen" class="screen">
+        <div id="coding-layout">
+            <div id="drink-panel">
+                <div id="coding-order">order: milk tea + boba</div>
+
+                <div id="drink-stage">
+                    <div id="drink-stack"></div>
+                </div>
+
+                <p id="feedback-text"></p>
+                <button id="next-order-button" style="display: none;">next customer →</button>
+            </div>
+
+            <div id="code-panel">
+                <div id="code-card">
+                    <h2>recipe book ♡</h2>
+
+                    <div id="command-list">
+                        <p>addTea("milk tea")</p>
+                        <p>addTea("fruit tea")</p>
+                        <p>addTea("matcha")</p>
+                        <p>addTopping("boba")</p>
+                        <p>addTopping("whipped cream")</p>
+                        <p>makeDrink()</p>
+                    </div>
+
+                    <h2>type your code</h2>
+
+                    <textarea id="code-input" spellcheck="false" placeholder='addTea("milk tea")
+addTopping("boba")
+makeDrink()'></textarea>
+
+                    <div id="coding-buttons">
+                        <button id="check-code-button">check code</button>
+                        <button id="reset-code-button">reset</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+
+    <audio id="bg-music" loop>
+        <source src="assets/audio/lofi.mp3" type="audio/mpeg">
+    </audio>
+</body>
+</html>

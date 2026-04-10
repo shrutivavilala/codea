@@ -1,0 +1,433 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: "Gaegu", cursive;
+    background-color: #f5e8ec;
+}
+
+.screen {
+    width: 100vw;
+    height: 100vh;
+    display: none;
+}
+
+.active-screen {
+    display: block;
+}
+
+#start-screen {
+    background-image: url("assets/backgrounds/start screen.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+#start-button {
+    position: absolute;
+    bottom: 12%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 260px;
+    height: 110px;
+    background-image: url("assets/ui/start button.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+#start-button:hover {
+    transform: translateX(-50%) scale(1.05);
+}
+
+#lesson-screen {
+    background-image: url("assets/backgrounds/instructions bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+}
+
+#lesson-screen.active-screen {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+#lesson-card {
+    width: 60%;
+    margin-top: 260px;
+    text-align: center;
+}
+
+#lesson-card h1 {
+    margin: 0 0 12px 0;
+    color: #ed9cb2;
+    font-size: 48px;
+    font-weight: normal;
+}
+
+#lesson-card p {
+    margin: 0;
+    color: #ed9cb2;
+    font-size: 28px;
+    line-height: 1.5;
+}
+
+#start-lesson-button,
+#make-drink-button,
+#check-code-button,
+#reset-code-button {
+    font-family: "Gaegu", cursive;
+    background-color: #fdf1f0;
+    color: #ca467c;
+    border: 2px solid #ca467c;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+#start-lesson-button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    font-size: 22px;
+}
+
+#start-lesson-button:hover,
+#make-drink-button:hover,
+#check-code-button:hover,
+#reset-code-button:hover {
+    background-color: #fbe3e6;
+}
+
+#customer-screen {
+    background-image: url("assets/backgrounds/coffee shop background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+}
+
+#customer-screen.active-screen {
+    display: block;
+}
+
+#customer-area {
+    position: absolute;
+    bottom: 55px;
+    left: -420px;
+    width: 900px;
+    height: 760px;
+    z-index: 1;
+}
+
+#customer-area.walk-in {
+    animation: walk-in 2s ease forwards;
+}
+
+#customer-image {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 700px;
+    height: auto;
+}
+
+#speech-bubble {
+    position: absolute;
+    top: 10px;
+    left: 300px;
+    width: 380px;
+    height: auto;
+}
+
+#speech-bubble-image {
+    width: 100%;
+    display: block;
+}
+
+#speech-text {
+    position: absolute;
+    top: 102px;
+    left: 38px;
+    width: 300px;
+    margin: 0;
+    text-align: center;
+    color: #ca467c;
+    font-size: 30px;
+    line-height: 1.15;
+}
+
+#table-image {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    object-position: center bottom;
+    z-index: 2;
+}
+
+#make-drink-button {
+    position: absolute;
+    left: 50%;
+    bottom: 85px;
+    transform: translateX(-50%);
+    padding: 14px 32px;
+    font-size: 24px;
+    display: none;
+    z-index: 3;
+}
+
+#make-drink-button:active {
+    background-color: #f9e3e5;
+}
+
+#coding-screen {
+    background-image: url("assets/backgrounds/codebg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+}
+
+#coding-screen.active-screen {
+    display: block;
+}
+
+
+#coding-layout {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 90px;
+    box-sizing: border-box;
+    gap: 60px;
+}
+
+#drink-panel {
+    width: 42%;
+    min-width: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#coding-order {
+    color: #fff4f5;
+    font-size: 34px;
+    margin-bottom: 18px;
+    text-align: center;
+    transform: translateX(80px);
+}
+
+#drink-stage {
+    width: 320px;
+    height: 420px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+#drink-stack {
+    position: relative;
+    width: 180px;
+    height: 300px;
+}
+
+.drink-cup-layer {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 180px;
+    height: auto;
+    bottom: 0;
+    z-index: 1;
+}
+
+.drink-fill-layer {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 128px;
+    height: auto;
+    bottom: 22px;
+    z-index: 2;
+}
+
+.drink-topping-layer {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 128px;
+    height: auto;
+    bottom: 22px;
+    z-index: 3;
+}
+
+.drink-boba-layer {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) scale(0.72);
+    transform-origin: center bottom;
+    width: 128px;
+    height: auto;
+    bottom: 35px;
+    z-index: 3;
+}
+
+.drink-whipped-cream-layer {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) scale(0.95);
+    transform-origin: center bottom;
+    width: 128px;
+    height: auto;
+    bottom: 135px;
+    z-index: 6;
+}
+
+.drink-outline-layer {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 180px;
+    height: auto;
+    bottom: 0;
+    z-index: 6;
+}
+
+.drink-lid-layer {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 180px;
+    height: auto;
+    bottom: 158px;
+    z-index: 4;
+}
+
+.drink-straw-layer {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 45px;
+    height: auto;
+    bottom: 50px;
+    z-index: 5;
+}
+#feedback-text {
+    min-height: 72px;
+    margin-top: 18px;
+    color: #fff4f5;
+    font-size: 32px;
+    text-align: center;
+    line-height: 1.2;
+    max-width: 420px;
+}
+
+#code-panel {
+    width: 48%;
+    min-width: 420px;
+    display: flex;
+    justify-content: center;
+}
+
+#code-card {
+    width: 100%;
+    max-width: 520px;
+    background-color: rgba(255, 245, 246, 0.95);
+    border: 3px solid #e9b8c8;
+    border-radius: 34px;
+    padding: 28px;
+    box-sizing: border-box;
+}
+
+#code-card h2 {
+    margin: 0 0 10px 0;
+    color: #ca467c;
+    font-size: 34px;
+    font-weight: normal;
+}
+
+#command-list {
+    background-color: rgba(255, 252, 252, 0.82);
+    border: 2px solid #efc7d4;
+    border-radius: 22px;
+    padding: 16px 18px;
+    margin-bottom: 20px;
+}
+
+#command-list p {
+    margin: 5px 0;
+    color: #ca467c;
+    font-size: 24px;
+    line-height: 1.15;
+}
+
+#code-input {
+    width: 100%;
+    height: 170px;
+    resize: none;
+    border: 2px solid #ca467c;
+    border-radius: 20px;
+    background-color: #fff9f8;
+    color: #ca467c;
+    font-family: "Gaegu", cursive;
+    font-size: 24px;
+    padding: 14px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+#code-input::placeholder {
+    color: #d78da8;
+}
+
+#coding-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+#check-code-button,
+#reset-code-button {
+    padding: 10px 22px;
+    font-size: 22px;
+}
+
+#next-order-button {
+    margin-top: 8px;
+    padding: 10px 24px;
+    font-size: 22px;
+    font-family: "Gaegu", cursive;
+    background-color: #fdf1f0;
+    color: #ca467c;
+    border: 2px solid #ca467c;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+#next-order-button:hover {
+    background-color: #fbe3e6;
+}
+
+@keyframes walk-in {
+    from {
+        left: -420px;
+    }
+
+    to {
+        left: 20px;
+    }
+}
+
+
