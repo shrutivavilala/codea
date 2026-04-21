@@ -430,4 +430,70 @@ body {
     }
 }
 
+#lesson2-screen {
+    background-image: url("assets/backgrounds/instructions bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+}
 
+#lesson2-screen.active-screen {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+#lesson2-card {
+    width: 60%;
+    margin-top: 245px;
+    text-align: center;
+}
+
+#lesson2-title {
+    margin: 0 0 14px 0;
+    color: #ed9cb2;
+    font-size: 48px;
+    font-weight: normal;
+}
+
+#lesson2-text {
+    margin: 0 auto;
+    color: #ed9cb2;
+    font-size: 28px;
+    line-height: 1.5;
+    max-width: 760px;
+    min-height: 180px;
+}
+
+#lesson2-progress {
+    margin-top: 14px;
+    color: #ca467c;
+    font-size: 24px;
+}
+
+#lesson2-buttons {
+    margin-top: 24px;
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+}
+
+#lesson2-prev-button,
+#lesson2-next-button,
+#start-lesson2-button {
+    font-family: "Gaegu", cursive;
+    background-color: #fdf1f0;
+    color: #ca467c;
+    border: 2px solid #ca467c;
+    border-radius: 999px;
+    cursor: pointer;
+    padding: 12px 28px;
+    font-size: 22px;
+}
+
+#lesson2-prev-button:hover,
+#lesson2-next-button:hover,
+#start-lesson2-button:hover {
+    background-color: #fbe3e6;
+}

@@ -8,7 +8,15 @@ document.addEventListener("DOMContentLoaded", () => {
     const startLessonButton = document.getElementById("start-lesson-button");
     const makeDrinkButton = document.getElementById("make-drink-button");
     const nextOrderButton = document.getElementById("next-order-button");
+    const lesson2Screen = document.getElementById("lesson2-screen");
 
+    const lesson2Title = document.getElementById("lesson2-title");
+    const lesson2Text = document.getElementById("lesson2-text");
+    const lesson2Progress = document.getElementById("lesson2-progress");
+    const lesson2PrevButton = document.getElementById("lesson2-prev-button");
+    const lesson2NextButton = document.getElementById("lesson2-next-button");
+    const startLesson2Button = document.getElementById("start-lesson2-button");
+    
     const customerArea = document.getElementById("customer-area");
     const customerImage = document.getElementById("customer-image");
     const speechText = document.getElementById("speech-text");
@@ -24,6 +32,36 @@ document.addEventListener("DOMContentLoaded", () => {
 
     let isRunning = false;
     let currentOrderIndex = 0;
+    let currentLesson2Slide = 0;
+
+
+    const lesson2Slides = [
+    {
+        title: "lesson 2: if statements ♡",
+        text: `an if statement lets your code make a choice.<br><br>
+        if something is true, the code does the action.<br>
+        if it is false, the code skips it.`
+            },
+    {
+        title: "how it works ♡",
+        text: `your code checks a condition.<br><br>
+        example:<br>
+        if money > 5<br>
+        addTopping("boba")`
+    },
+    {
+        title: "what that means ♡",
+        text: `if the condition is true, the action happens.<br><br>
+        if the condition is false, the action is skipped.`
+    },
+    {
+        title: "in this lesson ♡",
+        text: `the customer might say:<br><br>
+        "idk how much money i have, but if i have more than 5 bucks add boba. if not, don't."<br><br>
+        your code will decide what happens.`
+    }
+];
+
 
     const orders = [
         {
@@ -73,6 +111,28 @@ document.addEventListener("DOMContentLoaded", () => {
             bgMusic.play().catch(() => {});
         }
     }
+
+    function renderLesson2Slide() {
+        const slide = lesson2Slides[currentLesson2Slide];
+
+        lesson2Title.innerHTML = slide.title;
+        lesson2Text.innerHTML = slide.text;
+        lesson2Progress.textContent = `slide ${currentLesson2Slide + 1} of ${lesson2Slides.length}`;
+
+    if (currentLesson2Slide === 0) {
+        lesson2PrevButton.style.display = "none";
+    } else {
+        lesson2PrevButton.style.display = "inline-block";
+    }
+
+    if (currentLesson2Slide === lesson2Slides.length - 1) {
+        lesson2NextButton.style.display = "none";
+        startLesson2Button.style.display = "inline-block";
+    } else {
+        lesson2NextButton.style.display = "inline-block";
+        startLesson2Button.style.display = "none";
+    }
+}
 
     function getCurrentOrder() {
         return orders[currentOrderIndex];
@@ -263,7 +323,11 @@ document.addEventListener("DOMContentLoaded", () => {
             if (currentOrderIndex < orders.length - 1) {
                 nextOrderButton.style.display = "inline-block";
             } else {
-                feedbackText.textContent = "yayy! the order is correct ♡ you finished all the customers!";
+                feedbackText.textContent = "yayy! lesson 1 complete ♡";
+                await wait(1400);
+                currentLesson2Slide = 0;
+                renderLesson2Slide();
+                showScreen(lesson2Screen);
             }
         }
 
@@ -324,5 +388,23 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     });
 
+    lesson2NextButton.addEventListener("click", () => {
+    if (currentLesson2Slide < lesson2Slides.length - 1) {
+        currentLesson2Slide += 1;
+        renderLesson2Slide();
+    }
+});
+
+lesson2PrevButton.addEventListener("click", () => {
+    if (currentLesson2Slide > 0) {
+        currentLesson2Slide -= 1;
+        renderLesson2Slide();
+    }
+});
+
+startLesson2Button.addEventListener("click", () => {
+    alert("next: lesson 2 gameplay ♡");
+});
+    renderLesson2Slide();
     resetDrink();
 });
