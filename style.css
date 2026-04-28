@@ -497,3 +497,257 @@ body {
 #start-lesson2-button:hover {
     background-color: #fbe3e6;
 }
+
+#lesson2-customer-screen {
+    background-image: url("assets/backgrounds/coffee shop background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+}
+
+#lesson2-customer-screen.active-screen {
+    display: block;
+}
+
+#lesson2-customer-area {
+    position: absolute;
+    bottom: 55px;
+    left: -420px;
+    width: 900px;
+    height: 760px;
+    z-index: 1;
+}
+
+#lesson2-customer-area.walk-in {
+    animation: walk-in 2s ease forwards;
+}
+
+#lesson2-customer-image {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 500px;
+    height: auto;
+    object-fit: contain;
+}
+
+#lesson2-speech-bubble {
+    position: absolute;
+    top: 10px;
+    left: 300px;
+    width: 420px;
+    height: auto;
+}
+
+#lesson2-speech-bubble-image {
+    width: 100%;
+    display: block;
+}
+
+#lesson2-speech-text {
+    position: absolute;
+    top: 72px;
+    left: 42px;
+    width: 330px;
+    margin: 0;
+    text-align: center;
+    color: #ca467c;
+    font-size: 28px;
+    line-height: 1.08;
+}
+
+#lesson2-table-image {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    object-position: center bottom;
+    z-index: 2;
+}
+
+#lesson2-make-drink-button {
+    position: absolute;
+    left: 50%;
+    bottom: 85px;
+    transform: translateX(-50%);
+    padding: 14px 32px;
+    font-size: 24px;
+    font-family: "Gaegu", cursive;
+    background-color: #fdf1f0;
+    color: #ca467c;
+    border: 2px solid #ca467c;
+    border-radius: 999px;
+    cursor: pointer;
+    display: none;
+    z-index: 3;
+}
+
+#lesson2-make-drink-button:hover {
+    background-color: #fbe3e6;
+}
+
+/* new: lesson 2 coding screen */
+#lesson2-coding-screen {
+    background-image: url("assets/backgrounds/codebg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+}
+
+#lesson2-coding-screen.active-screen {
+    display: block;
+}
+
+#lesson2-coding-layout {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 90px;
+    box-sizing: border-box;
+    gap: 60px;
+}
+
+#lesson2-drink-panel {
+    width: 42%;
+    min-width: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#lesson2-coding-order {
+    color: #fff4f5;
+    font-size: 34px;
+    margin-bottom: 18px;
+    text-align: center;
+    transform: translateX(30px);
+}
+
+#lesson2-drink-stage {
+    width: 320px;
+    height: 420px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+#lesson2-drink-stack {
+    position: relative;
+    width: 180px;
+    height: 300px;
+}
+
+#lesson2-feedback-text {
+    min-height: 100px;
+    margin-top: 18px;
+    color: #fff4f5;
+    font-size: 30px;
+    text-align: center;
+    line-height: 1.2;
+    max-width: 460px;
+}
+
+#lesson2-next-order-button {
+    margin-top: 8px;
+    padding: 10px 24px;
+    font-size: 22px;
+    font-family: "Gaegu", cursive;
+    background-color: #fdf1f0;
+    color: #ca467c;
+    border: 2px solid #ca467c;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+#lesson2-next-order-button:hover {
+    background-color: #fbe3e6;
+}
+
+#lesson2-code-panel {
+    width: 48%;
+    min-width: 420px;
+    display: flex;
+    justify-content: center;
+}
+
+#lesson2-code-card {
+    width: 100%;
+    max-width: 520px;
+    background-color: rgba(255, 245, 246, 0.95);
+    border: 3px solid #e9b8c8;
+    border-radius: 34px;
+    padding: 28px;
+    box-sizing: border-box;
+}
+
+#lesson2-code-card h2 {
+    margin: 0 0 10px 0;
+    color: #ca467c;
+    font-size: 34px;
+    font-weight: normal;
+}
+
+#lesson2-command-list {
+    background-color: rgba(255, 252, 252, 0.82);
+    border: 2px solid #efc7d4;
+    border-radius: 22px;
+    padding: 16px 18px;
+    margin-bottom: 20px;
+}
+
+#lesson2-command-list p {
+    margin: 5px 0;
+    color: #ca467c;
+    font-size: 24px;
+    line-height: 1.15;
+}
+
+#lesson2-code-input {
+    width: 100%;
+    height: 170px;
+    resize: none;
+    border: 2px solid #ca467c;
+    border-radius: 20px;
+    background-color: #fff9f8;
+    color: #ca467c;
+    font-family: "Gaegu", cursive;
+    font-size: 24px;
+    padding: 14px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+#lesson2-code-input::placeholder {
+    color: #d78da8;
+}
+
+#lesson2-coding-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+#lesson2-check-code-button,
+#lesson2-reset-code-button {
+    padding: 10px 22px;
+    font-size: 22px;
+    font-family: "Gaegu", cursive;
+    background-color: #fdf1f0;
+    color: #ca467c;
+    border: 2px solid #ca467c;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+#lesson2-check-code-button:hover,
+#lesson2-reset-code-button:hover {
+    background-color: #fbe3e6;
+}

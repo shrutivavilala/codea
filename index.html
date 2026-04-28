@@ -103,6 +103,69 @@ makeDrink()'></textarea>
         </div>
     </div>
 
+            <!-- new: lesson 2 customer screen -->
+    <div id="lesson2-customer-screen" class="screen">
+        <div id="lesson2-customer-area">
+            <img id="lesson2-customer-image" src="assets/customers/customer1/happy.PNG" alt="customer">
+
+            <div id="lesson2-speech-bubble">
+                <img id="lesson2-speech-bubble-image" src="assets/ui/text bubble.png" alt="speech bubble">
+                <p id="lesson2-speech-text">
+                    idk how much money i have, but if i have more than 5 bucks add boba. if not, don't ♡
+                </p>
+            </div>
+        </div>
+
+        <button id="lesson2-make-drink-button">make drink →</button>
+
+        <img id="lesson2-table-image" src="assets/backgrounds/coffee shop table.png" alt="table">
+    </div>
+
+    <div id="lesson2-coding-screen" class="screen">
+        <div id="lesson2-coding-layout">
+            <div id="lesson2-drink-panel">
+                <div id="lesson2-coding-order">rule: if money > 5, add boba</div>
+
+                <div id="lesson2-drink-stage">
+                    <div id="lesson2-drink-stack"></div>
+                </div>
+
+                <p id="lesson2-feedback-text"></p>
+                <button id="lesson2-next-order-button" style="display: none;">next customer →</button>
+            </div>
+
+            <div id="lesson2-code-panel">
+                <div id="lesson2-code-card">
+                    <h2>recipe book ♡</h2>
+
+                    <div id="lesson2-command-list">
+                        <p>addTea("milk tea")</p>
+                        <p>addTea("fruit tea")</p>
+                        <p>addTea("matcha")</p>
+                        <p>if money > 5</p>
+                        <p>if money >= 7</p>
+                        <p>if money < 5</p>
+                        <p>addTopping("boba")</p>
+                        <p>addTopping("whipped cream")</p>
+                        <p>makeDrink()</p>
+                    </div>
+
+                    <h2>type your code</h2>
+
+                    <textarea id="lesson2-code-input" spellcheck="false" placeholder='addTea("milk tea")
+if money > 5
+addTopping("boba")
+makeDrink()'></textarea>
+
+                    <div id="lesson2-coding-buttons">
+                        <button id="lesson2-check-code-button">check code</button>
+                        <button id="lesson2-reset-code-button">reset</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="main.js"></script>
 
     <audio id="bg-music" loop>
